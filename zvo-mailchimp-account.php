@@ -3,7 +3,7 @@
  * Plugin Name: ZVO - Mailchimp Account
  * Plugin URI: https://www.zv-oosterplas.nl/
  * Description: Adds [zvo_mailchimp_account] so logged-in members can review and manage newsletter subscription state from their Mijn ZVO area.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Author: ZVO
  * Author URI: https://www.zv-oosterplas.nl/
  * Text Domain: zvo-mailchimp-account
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZVO_MAILCHIMP_ACCOUNT_VERSION', '0.1.0' );
+define( 'ZVO_MAILCHIMP_ACCOUNT_VERSION', '0.1.1' );
 define( 'ZVO_MAILCHIMP_ACCOUNT_SLUG', 'zvo-mailchimp-account' );
 define( 'ZVO_MAILCHIMP_ACCOUNT_FILE', __FILE__ );
 define( 'ZVO_MAILCHIMP_ACCOUNT_DIR', plugin_dir_path( __FILE__ ) );
